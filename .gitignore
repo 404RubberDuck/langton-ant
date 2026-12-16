@@ -1,0 +1,10 @@
+# Lean build products and downloaded dependencies
+/lean/.lake/
+
+# Local Python environments and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# Finder metadata
+.DS_Store

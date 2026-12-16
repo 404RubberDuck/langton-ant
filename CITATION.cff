@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this work if you use the board, program or formal proof."
+title: "Langton's ant need not build a highway"
+type: software
+authors:
+  - family-names: Gundersen
+    given-names: Benjamin
+    orcid: "https://orcid.org/0009-0006-1356-3015"

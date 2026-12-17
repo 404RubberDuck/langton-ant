@@ -3,7 +3,7 @@
 ## Definitions
 
 A state $S_t=(B_t,p_t,h_t)$ consists of a finite set $B_t\subset\mathbb Z^2$ of black cells, a head
-position $p_t\in\mathbb Z^2$, and a heading $h_t\in\{0,1,2,3\}$ meaning north, east, south,
+position $p_t\in\mathbb Z^2$, and a heading $h_t\in\lbrace 0,1,2,3\rbrace$ meaning north, east, south,
 west in that order. East increases $x$ and north increases $y$. Every cell outside $B_t$ is
 white. $S_t$ is the state before update $t$. By a translation and a proper rotation the
 initial pose is $p_0=(0,0)$, $h_0=0$ (north).
@@ -12,7 +12,7 @@ With $b_t=1$ if $p_t\in B_t$ and $b_t=0$ otherwise, one update is
 
 $$
 h_{t+1}=h_t+1-2b_t \pmod 4,\qquad
-B_{t+1}=B_t\,\triangle\,\{p_t\},\qquad
+B_{t+1}=B_t\mathbin{\triangle}\lbrace p_t\rbrace,\qquad
 p_{t+1}=p_t+e_{h_{t+1}},
 $$
 
@@ -34,7 +34,7 @@ number of black cells by 12.
 ## Conjecture
 
 For every finite initial black set $B_0$, including the empty set, there are $T\ge 0$ and
-$r\in\{0,\ldots,103\}$ such that the turn at every time $T+j$, $j\ge 0$, is
+$r\in\lbrace 0,\ldots,103\rbrace$ such that the turn at every time $T+j$, $j\ge 0$, is
 $w[(r+j) \bmod 104]$.
 
 The assertion concerns the whole infinite tail of the turn sequence. Cells left behind are allowed
